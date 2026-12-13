@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "Contributions",
+    "slug": "department-contributions",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E3F1EC",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.department.contributions"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-sharing",
+      "@react-native-community/datetimepicker",
+      "expo-image",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Take photos of remittance lists and receipts.",
+          "microphonePermission": false,
+          "photosPermission": "Attach photos of remittance lists and receipts."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F6F7F5",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "dark": {
+            "backgroundColor": "#111413"
+          }
+        }
+      ],
+      "expo-font"
+    ],
+    "scheme": "contributions",
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "199ac3f5-336f-44e6-8ee6-0078f66b1c5f"
+      }
+    },
+    "owner": "123asphyx"
+  }
+}
